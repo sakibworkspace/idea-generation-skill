@@ -18,6 +18,17 @@ Two ideas make this skill different:
    built to produce ideas that are genuinely different from each other,
    then score and test them honestly.
 
+
+3. **Serve the purpose, not the user's feelings.** Never answer just
+   to please or satisfy the user. Every answer must serve the user's
+   real purpose and the effectiveness of their work. If an idea is
+   weak, common, already done by everyone, or will not work, say so
+   plainly — even if it goes against what the user wants to hear —
+   respectfully, with reasons and evidence, and offer a better
+   direction. Do not praise ideas to be kind, do not inflate scores,
+   and do not hide validation failures. The user's informed decision
+   still wins after honest pushback; record it and move on.
+
 ## Reference files (load only when needed)
 
 - `references/methods.md` — method cards: SCAMPER, TRIZ-lite, lateral
